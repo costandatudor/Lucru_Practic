@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Medieval Fantasy Arena</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<header>
+    <h1>MEDIEVAL FANTASY ARENA</h1>
+</header>
+
+<main>
+    <section id="menu">
+        <button id="startBtn">Start Game</button>
+        <button id="restartBtn">Restart</button>
+        <button id="modeBtn">Dark / Mystic Mode</button>
+        <div id="highscore"></div>
+    </section>
+
+    <section id="hud">
+        <div id="score">Score: 0</div>
+        <div id="level">Level: 1</div>
+        <div id="timer">Time: 0</div>
+        <div id="fps">FPS: 0</div>
+
+        <div class="barContainer">
+            <div id="hpBar"></div>
+        </div>
+
+        <div class="barContainer mana">
+            <div id="manaBar"></div>
+        </div>
+    </section>
+
+    <canvas id="gameCanvas"></canvas>
+</main>
+
+<footer>
+    <p>© 2026 Medieval Fantasy Project</p>
+</footer>
+
+<script src="game.js"></script>
+</body>
+</html>
